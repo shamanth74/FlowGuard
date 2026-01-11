@@ -1,0 +1,33 @@
+# Compiled Java classes
+out/
+*.class
+
+# Internal documentation (not for public repo)
+DESIGN.md
+EDGE_CASES.md
+TESTING_STRATEGY.md
+PROJECT_SUMMARY.md
+RESUME_BULLETS.md
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build artifacts
+build/
+target/
+bin/
+
+# Logs
+*.log
+
